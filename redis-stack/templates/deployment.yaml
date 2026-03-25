@@ -21,7 +21,10 @@ spec:
         image: {{ .Values.redis_stack.image }}:{{ .Values.redis_stack.tag }}
         imagePullPolicy: Always
         {{- if .Values.redis_stack.redis_args }}
-        args: [{{ .Values.redis_stack.redis_args | quote }}]
+        args:
+        {{- range (splitList " " .Values.redis_stack.redis_args) }}
+          - {{ . | quote }}
+        {{- end }}
         {{- end }}
         ports:
         - containerPort: {{ .Values.redis_stack.redis_server_port }}

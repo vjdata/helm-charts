@@ -3,12 +3,12 @@ entries:
   redis-stack:
   - apiVersion: v2
     appVersion: 7.4.8
-    created: "2026-03-25T14:24:27.2488068+01:00"
+    created: "2026-03-25T15:00:32.0640356+01:00"
     description: A Helm chart for Kubernetes
-    digest: 8420528820280e3c9d5b9112b5f51639a5e0106261f981852b75a2332a4fe7dd
+    digest: 5497fe7afbd08b418ea034f6ce7b9f91ad51c64413c0d02af8a613637f4d2594
     name: redis-stack
     type: application
     urls:
-    - https://vjdata.github.io/helm-charts/redis-stack-0.4.21.tgz
-    version: 0.4.21
-generated: "2026-03-25T14:24:27.2476829+01:00"
+    - https://vjdata.github.io/helm-charts/redis-stack-1.4.21.tgz
+    version: 1.4.21
+generated: "2026-03-25T15:00:32.06294+01:00"
